@@ -18,7 +18,7 @@ file and rendered with plain JavaScript, with live search as you type.
 ## Run locally
 
 ```bash
-git clone https://github.com/eynort/ShoppingGO.git
+git clone https://github.com/bl4tcz/ShoppingGO.git
 cd ShoppingGO
 python3 -m http.server 8000   # fetch() needs a server, not file://
 # open http://localhost:8000
@@ -44,7 +44,7 @@ To change the catalog, edit `products.json`.
 
 **Bryant Caballero**, Senior Full Stack Developer:
 [portfolio](https://dev.criollolabs.com) ·
-[LinkedIn](https://www.linkedin.com/in/bryantdev/) ·
-[GitHub](https://github.com/eynort)
+[LinkedIn](https://www.linkedin.com/in/bl4tcz/) ·
+[GitHub](https://github.com/bl4tcz)
 
 If you found it useful, a ⭐ helps others find it.
