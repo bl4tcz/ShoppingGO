@@ -1,6 +1,6 @@
 # ShoppingGO: a vanilla JavaScript storefront
 
-**[Live demo](https://eynort.github.io/ShoppingGO/)** · HTML · CSS · JavaScript · JSON
+**[Live demo](https://bl4tcz.github.io/ShoppingGO/)** · HTML · CSS · JavaScript · JSON
 
 ![ShoppingGO screenshot](./screenshot.png)
 
