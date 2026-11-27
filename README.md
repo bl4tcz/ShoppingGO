@@ -1,12 +1,50 @@
-![Screenshot](/screenshot.png)
+# ShoppingGO: a vanilla JavaScript storefront
 
-## ShoppingGO
-ShoppingGo is a website that sought to serve as a practice for me (veD-tnayrB), in this exercise the knowledge about HTML, CSS, JS, JSON was reinforced, if you have any comments that help improve any of the aspects of this you are completely welcome!!!
+**[Live demo](https://eynort.github.io/ShoppingGO/)** · HTML · CSS · JavaScript · JSON
 
-### Author
+![ShoppingGO screenshot](./screenshot.png)
 
-- [Twitter](https://twitter.com/BryantDev_)
+A small phone store built without frameworks: the catalog is loaded from a JSON
+file and rendered with plain JavaScript, with live search as you type.
 
-- [Github](https://github.com/veD-tnayrB/)
+## Features
 
-#### Made with ❤
+- Product catalog loaded from [`products.json`](./products.json) with `fetch`
+- Live search that filters products on every keystroke
+- Optimized `.webp` product images
+- Responsive layout
+- Zero dependencies and no build step
+
+## Run locally
+
+```bash
+git clone https://github.com/eynort/ShoppingGO.git
+cd ShoppingGO
+python3 -m http.server 8000   # fetch() needs a server, not file://
+# open http://localhost:8000
+```
+
+To change the catalog, edit `products.json`.
+
+## Project structure
+
+| Path | What it is |
+| :--- | :--- |
+| `index.html` | Page markup |
+| `app.js` | Loads the catalog and wires up search |
+| `js/ui.js` | DOM rendering |
+| `products.json` | Product data |
+| `assets/img/` | Logo and product images |
+
+## License
+
+[MIT](./LICENSE)
+
+## Author
+
+**Bryant Caballero**, Senior Full Stack Developer:
+[portfolio](https://dev.criollolabs.com) ·
+[LinkedIn](https://www.linkedin.com/in/bryantdev/) ·
+[GitHub](https://github.com/eynort)
+
+If you found it useful, a ⭐ helps others find it.
